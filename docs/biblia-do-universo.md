@@ -69,7 +69,10 @@ Os rótulos adicionais que apareceram apenas na arte do mapa continental são pr
 ## Kaelor
 - Drow, mercenário e guerreiro lendário sem magia; vence por técnica, experiência, inteligência, talento e força de vontade. É muito difícil de derrotar, mas não invulnerável.
 - Aparência: pele cinza-escura, cabelos brancos longos e soltos, olhos vermelhos, alto, atlético/musculoso, rosto masculino refinado, sem barba e sem cicatrizes.
-- Usa duas espadas grandes quase da sua altura, de aço tradicional, com design elegante e aristocrático.
+- Empunha duas armas distintas, ambas de aço tradicional e com acabamento elegante e aristocrático: **Genesis**, uma espada colossal projetada para ser usada com as duas mãos, e **Apocalypse**, uma rapieira.
+- **Genesis — espada do Sol:** lâmina longa e robusta, quase da altura de Kaelor, com perfil que se afina em direção à ponta. Apesar de ter sido projetada para duas mãos, Kaelor a maneja somente com a mão esquerda. O punho é envolto em material escuro trançado; a guarda tem linhas angulares e levemente curvadas. O pomo esférico é a única referência visual ao Sol.
+- **Apocalypse — rapieira da Lua:** lâmina reta, extremamente fina e estreita, própria de uma rapieira, com ponta aguda. Sua guarda é mais elaborada e formada por hastes curvas que protegem a mão, enquanto o punho é estreito e escuro. O pomo esférico é a única referência visual à Lua. A temática lunar não aparece na lâmina ou na guarda.
+- Os nomes e a associação temática estão definidos: Genesis representa o Sol; Apocalypse representa a Lua. A temática é simbólica e visual; não há poderes mágicos atribuídos às armas.
 - Equipamento mistura armadura nobre e equipamento mercenário: preto, couro marrom-escuro, metal envelhecido, peitoral fechado, luvas reforçadas, botas altas, anel-sinete e chapéu preto de aba larga com penas escuras; sem capa. A roupa varia conforme a ocasião.
 - Elaris usa o chapéu dele durante as viagens.
 - Seu legado é composto por reputação, alianças e pessoas que ainda se lembram de seus feitos.
