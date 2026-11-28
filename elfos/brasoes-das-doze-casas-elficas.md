@@ -3,7 +3,7 @@
 > **Localização:** esta documentação foi reorganizada na pasta `elfos/`. Os brasões continuam uma proposta visual sujeita a revisão individual; a aprovação da estrutura do reino não transforma os desenhos dos brasões em cânone definitivo.
 
 
-> **Estado:** proposta visual provisória. O criador gostou desta primeira coleção, mas isso não torna os símbolos, cores, lemas ou interpretações cânone definitivo. Tudo permanece sujeito a revisão individual. Este arquivo registra a proposta visual atual; não altera a hierarquia política nem as funções já descritas para as casas.
+> **Estado:** proposta visual parcialmente provisória. A maioria dos brasões permanece sujeita a revisão individual. Os elementos específicos da Casa Nailo indicados abaixo foram aprovados pelo criador em 28/11/2026. Este arquivo registra as propostas visuais sem alterar a hierarquia política nem as funções já descritas para as casas.
 
 ## Coleção visual
 
@@ -30,13 +30,22 @@ As cores e os motivos abaixo descrevem a proposta visual atual. São escolhas vi
 | **Caerthas** | Árvore dourada com raízes visíveis, em verde e ouro. | Território, recursos, administração e continuidade. |
 | **Vaerindel** | Broto ou folhas novas num escudo claro com detalhes verdes. | Reforma, adaptação e renovação. |
 | **Veltharion** | Coroa acima de um livro aberto, com ornamentos vegetais, em vinho e ouro. | Linhagem, memória ancestral, precedentes e tradição religiosa. |
-| **Nailo** | Rosa branca entre ramos escuros e espinhos, em preto, prata e cinza. | Sobrevivência, vínculos incomuns, reconstrução e recuperação de influência. |
+| **Nailo** | Rosa branca ladeada por ramos de espinhos; estandarte preto. | Sobrevivência, vínculos incomuns, reconstrução e recuperação de influência. |
+
+## Elementos aprovados da Casa Nailo
+
+Em **28/11/2026**, foram aprovados os seguintes elementos visuais da Casa Nailo:
+
+- **Brasão:** uma rosa branca, com ramos de espinhos posicionados nas laterais.
+- **Estandarte:** preto.
+
+Essas definições substituem a proposta provisória anterior para o símbolo e a cor do estandarte. Não foram definidos lema, inscrições, proporções oficiais, formato obrigatório do escudo ou regras detalhadas de aplicação em selos, roupas, armaduras e documentos.
 
 ## Limites desta proposta
 
 - Não foram definidos lemas oficiais; os termos que aparecem na imagem original são descritores temáticos, não lemas canônicos.
 - Não foram estabelecidas regras formais para combinação de cores, uso em estandartes, selos, armaduras ou documentos.
-- A rosa de Nailo, o olho de Orynthar, a coroa e o livro de Veltharion, assim como todos os demais motivos, podem ser alterados.
+- Os elementos aprovados da Casa Nailo não são provisórios e só devem ser alterados mediante nova decisão expressa do criador. Os demais motivos e propostas visuais continuam sujeitos a revisão.
 - As cores não determinam personalidade, alinhamento moral ou comportamento de cada integrante da casa.
 - Para uso em jogo, pode ser necessário redesenhar brasões individuais para melhorar legibilidade em tamanhos pequenos.
 

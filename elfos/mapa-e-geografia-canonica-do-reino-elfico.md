@@ -59,8 +59,9 @@ A Casa Nailo possui um domínio territorial na porção superior do Lago Espelho
 - Alguns vilarejos dessa margem estão sob autoridade de Nailo.
 - A outra parte do lago não é considerada propriedade de Nailo por esta definição; a casa não controla automaticamente todo o lago nem os territórios das sociedades independentes próximas.
 - A povoação principal da Casa Nailo chama-se **Rosanil**.
-- Rosanil é uma pequena cidade/vila fortificada às margens do lago, próxima à cachoeira, com torres e construções acompanhando a encosta. É muito menor que o Porto de Sylvarion.
-- Rosanil funciona como centro territorial e administrativo da Casa Nailo. Sua aparência toma por referência a imagem de castelo/povoação à beira do lago enviada pelo criador.
+- Rosanil é uma pequena povoação fortificada às margens do lago, próxima à cachoeira, com construções de pedra, telhados escuros, torres discretas e edifícios distribuídos em níveis pela encosta. É muito menor que o Porto de Sylvarion.
+- Rosanil funciona como centro territorial e administrativo da Casa Nailo, mas não é uma capital nem uma cidade monumental. A família é nobre, porém sua riqueza não deve ser representada por ostentação arquitetônica ou escala urbana grandiosa.
+- A aparência geral aprovada está documentada em [Rosanil — referência visual aprovada](rosanil-referencia-visual.md), que contém a arte de referência e seus limites de interpretação.
 - A escala e o tamanho de Rosanil são relativos: trata-se de um centro pequeno comparado ao Porto de Sylvarion, sem população numérica definida.
 
 ### O que essa distribuição estabelece — e o que não estabelece
