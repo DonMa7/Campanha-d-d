@@ -2,7 +2,7 @@
 
 > **Estado:** referência visual geral aprovada pelo criador em 28/11/2026. Esta arte passa a ser a referência principal para a aparência de Rosanil. Elementos incidentais da composição não definem automaticamente medidas, quantidades ou posições exatas.
 
-![Rosanil — povoação fortificada da Casa Nailo](assets/rosanil-referencia-visual.jpg)
+![Rosanil — povoação fortificada da Casa Nailo](assets/rosanil-referencia-visual.webp)
 
 ## Caracterização visual aprovada
 
